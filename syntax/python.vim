@@ -977,7 +977,7 @@ hi! link pyCompare SpecialChar
 " match/case statement {{{
 
   syn region pyMatchRegion matchgroup=pyConditional display
-        \ start=/^\s*\zsmatch\>/
+        \ start=/^\s*\zsmatch\>\%(\s*=\)\@!/
         \ end=/:/ keepend extend
         \ nextgroup=@pyClStatements skipwhite
         \ contains=@pyExpr
